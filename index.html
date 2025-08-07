@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="./src/output.css" />
+    <title>Frontend Mentor | NFT preview card component</title>
+  </head>
+  <body
+    class="bg-Blue-950-main-BG text-white min-h-screen grid place-items-center"
+  >
+    <!-- main es mejor para esta tarjeta por semantica -->
+    <main>
+      <div class="w-[327px] bg-Blue-900-card-BG p-6 rounded-[15px]">
+        <div class="relative mb-6 group">
+          <img
+            class="rounded-lg"
+            src="./assets/images/image-equilibrium.jpg"
+            alt="image-equilibrium.jpg"
+          />
+
+          <div
+            class="bg-Cyan-400/50 absolute top-0 w-full h-full place-items-center rounded-lg hidden group-hover:grid transition-all duration-1000 ease-in-out cursor-pointer"
+          >
+            <img src="./assets/images/icon-view.svg" alt="icon-view" />
+          </div>
+        </div>
+
+        <h2
+          class="font-semibold text-lg mb-3 hover:text-Cyan-400 cursor-pointer"
+        >
+          Equilibrium #3429
+        </h2>
+
+        <p class="text-Blue-500 mb-4">
+          Our Equilibrium collection promotes balance and calm.
+        </p>
+
+        <div class="flex place-content-between mb-4">
+          <div class="flex gap-1.5 items-center">
+            <img src="./assets/images/icon-ethereum.svg" alt="Ethereum Icon" />
+            <p class="text-Cyan-400">0.041 ETH</p>
+          </div>
+
+          <div class="flex gap-1.5 items-center">
+            <img src="./assets/images/icon-clock.svg" alt="icon-clock" />
+            <p class="text-Blue-500">3 days left</p>
+          </div>
+        </div>
+
+        <hr class="text-Blue-800-line mb-4" />
+
+        <div class="flex items-ceter gap-4">
+          <img
+            class="w-[33px] h-[33px] border border-white rounded-full"
+            src="./assets/images/image-avatar.png"
+            alt="image-avatar"
+          />
+          <p class="text-Blue-500">
+            Creation of
+            <span class="text-white cursor-pointer hover:text-Cyan-400"
+              >Jules Wyvern</span
+            >
+          </p>
+        </div>
+      </div>
+    </main>
+
+    <!-- <div class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
+        >Frontend Mentor</a
+      >. Coded by <a href="#">F2 Design</a>.
+    </div> -->
+  </body>
+</html>
